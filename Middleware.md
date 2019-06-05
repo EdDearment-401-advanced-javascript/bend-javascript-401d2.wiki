@@ -1,0 +1,5 @@
+What is middleware? Well in the most simplest terms it is a software that acts a bridge to another piece of software. This can range from: Processing data, database access, game engines, to even robot controls. It is software that software developers use to make software development easier. Lets break this down.
+
+Using the example of a game engine which can handle physics, graphics, and other properties of games can enable game developers to focus on the game instead of having to deal with physics. A game engine can handle how an arrow works when the player fires an arrow so that the game developer doesn't have to think about the physics of projectile motion, and can instead focus on the game.
+
+One important thing I learned about our development scope (node and API servers) is that order matters. Now when I read this the first thought that came to my mind was isn't the behavior of node asynchronous? To which I believe the solution is that in this case no because you don't want your response to have acted before your request has been fully processed.
