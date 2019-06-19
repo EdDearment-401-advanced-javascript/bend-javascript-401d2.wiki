@@ -1,0 +1,3 @@
+TCP is level on the whole internet that the average person won't care about. However, it is a very fascinating layer in the grand scheme. To me what it reminded me of was electric power. Like TCP electric power is something the average person probably won't care about. So I will use electric power as an analogy.
+
+What we know. Like (most) forms of internet electric power normally comes through on a cable(or wire). What TCP is like is the distribution of electric power. You see when you flip on a light or use a microwave it lets your meter the meter reader then reads the meter and gives it to your power company. Now where this analogy falls short is that everything happens with out wires. 
