@@ -1,3 +1,7 @@
 TCP is level on the whole internet that the average person won't care about. However, it is a very fascinating layer in the grand scheme. To me what it reminded me of was electric power. Like TCP electric power is something the average person probably won't care about. So I will use electric power as an analogy.
 
 What we know. Like (most) forms of internet electric power normally comes through on a cable(or wire). What TCP is like is the distribution of electric power. You see when you flip on a light or use a microwave it lets your meter the meter reader then reads the meter and gives it to your power company. Now where this analogy falls short is that everything happens with out wires. 
+
+Because TCP is wireless it behaves a little different. With TCP a connection is always made this would be like plugging something into an outlet. Now with out getting too much into the weeds, we can say that the electric power grid is a series of nodes that can transmit energy (or data) to an individual user. When the user makes a request to a website (or turns on a light) a message is sent to a server (or power supplier) which grants the request.
+
+Like I stated this analogy does fall short because the technologies used are different and the TCP is much more complex. This also could be because electricity has been around for over 100 years and TCP was first conceived in 1974. 
