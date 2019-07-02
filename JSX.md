@@ -30,3 +30,5 @@ These outputs are exactly the same the only difference is how they are written. 
 <div>
 ```
 to make it easier to find issues and be more expletive in our code.
+
+Code from: https://reactjs.org/docs/react-without-jsx.html
