@@ -1,6 +1,8 @@
 First off this article really appealed to me. The first part of the document talks about mounting which when I first read about it was confusing. One of the definitions(in the Enzyme documentation) was as follows: 
 ```
-A method that re-mounts the component, if it is not currently mounted. This can be used to simulate a component going through an unmount/mount lifecycle.
+A method that re-mounts the component, if it is not currently mounted. 
+This can be used to simulate a component 
+going through an unmount/mount lifecycle.
 ```
 This I thought was just a horrible definition because it uses the word in the definition multiple times. If you are already struggling what mounting is this definition is useless. However after reading the FreeCodeCamp version of mounting I feel like I understand it better. What mounting does is adds nodes to the DOM. This mounting is able to manipulate the DOM or render data to the DOM. The mounting process is also where a lot of the asynchronous calls to the database occur. 
 
